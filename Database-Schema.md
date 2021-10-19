@@ -1,1 +1,1 @@
-![](https://discord.com/channels/899743063755354213/900057380295958599/900057406397116476)
+![](https://cdn.discordapp.com/attachments/900057380295958599/900057406199967784/Digizon_Schema.png)
